@@ -2,98 +2,98 @@
 @import "tailwindcss";
 
 :root {
-  /* Core Brand & Accent Colors (Premium Forest Green & Champagne) */
-  --color-primary: #174C3C;
-  --color-primary-dark: #103D30;
-  --color-primary-shadow: #C18B45;
-  --color-secondary: #102C27;
-  --color-secondary-mid: #285747;
-  --color-secondary-hero: #153F33;
-  --color-accent: #C18B45;
+  /* Core Brand & Accent Colors (Royal Navy & Electric Blue) */
+  --color-primary: #111E45;
+  --color-primary-dark: #080F27;
+  --color-primary-shadow: #4D83D8;
+  --color-secondary: #080F27;
+  --color-secondary-mid: #244B91;
+  --color-secondary-hero: #111E45;
+  --color-accent: #4D83D8;
 
-  /* Neutral & Warm Light Surfaces */
+  /* Neutral & Cool Light Surfaces */
   --color-background: #FFFFFF;
-  --color-surface: #F5F5EF;
-  --color-surface-ice: #DFE9E1;
-  --color-surface-subtle: #FAFAF6;
-  --color-surface-dark: #F0F2EB;
-  --color-surface-footer: #102C27;
+  --color-surface: #F3F6FC;
+  --color-surface-ice: #E4EBF7;
+  --color-surface-subtle: #F8FAFE;
+  --color-surface-dark: #E9EEF7;
+  --color-surface-footer: #080F27;
   --color-surface-glass: rgba(255, 255, 255, 0.09);
 
   /* Semantic Band & Component Tokens */
-  --band-utility-bg: #102C27;
+  --band-utility-bg: #080F27;
   --band-utility-fg: #FFFFFF;
 
   --band-hero-left-bg: linear-gradient(
     145deg,
-    #102C27 0%,
-    #174C3C 55%,
-    #285747 100%
+    #080F27 0%,
+    #111E45 55%,
+    #244B91 100%
   );
   --band-hero-left-fg: #FFFFFF;
-  --band-hero-arch-bg: #0B211C;
-  --band-hero-right-bg: #DFE9E1;
-  --band-hero-right-fg: #102C27;
-  --band-hero-right-divider: rgba(16, 44, 39, 0.18);
-  --band-hero-wordmark: #102C27;
-  --band-hero-wordmark-accent: #C18B45;
+  --band-hero-arch-bg: #060B1C;
+  --band-hero-right-bg: #E4EBF7;
+  --band-hero-right-fg: #080F27;
+  --band-hero-right-divider: rgba(17, 30, 69, 0.18);
+  --band-hero-wordmark: #080F27;
+  --band-hero-wordmark-accent: #4D83D8;
 
   --band-services-bg: linear-gradient(
     145deg,
-    rgba(16, 44, 39, 0.98) 0%,
-    rgba(23, 76, 60, 0.94) 55%,
-    rgba(40, 87, 71, 0.92) 100%
+    rgba(8, 15, 39, 0.99) 0%,
+    rgba(17, 30, 69, 0.96) 55%,
+    rgba(36, 75, 145, 0.94) 100%
   );
   --band-services-card-bg: rgba(255, 255, 255, 0.08);
   --band-services-card-hover-bg: rgba(255, 255, 255, 0.14);
   --band-services-card-border: rgba(255, 255, 255, 0.16);
-  --band-services-card-hover-border: rgba(193, 139, 69, 0.65);
+  --band-services-card-hover-border: rgba(77, 131, 216, 0.75);
 
-  --band-why-bg: #F5F5EF;
+  --band-why-bg: #F3F6FC;
   --band-why-card-bg: #FFFFFF;
-  --band-why-card-border: #E0E5DC;
+  --band-why-card-border: #E1E7F0;
   --band-why-card-hover-bg: #FFFFFF;
-  --band-why-card-hover-border: #174C3C;
-  --band-why-icon-bg: #DFE9E1;
-  --band-why-icon-fg: #174C3C;
-  --band-why-ring: rgba(16, 44, 39, 0.06);
+  --band-why-card-hover-border: #244B91;
+  --band-why-icon-bg: #E4EBF7;
+  --band-why-icon-fg: #244B91;
+  --band-why-ring: rgba(17, 30, 69, 0.06);
 
   --band-cta-bg:
     radial-gradient(
       circle at 18% 20%,
-      rgba(193, 139, 69, 0.22),
+      rgba(77, 131, 216, 0.24),
       transparent 52%
     ),
     radial-gradient(
       circle at 84% 78%,
-      rgba(40, 87, 71, 0.55),
+      rgba(36, 75, 145, 0.55),
       transparent 48%
     ),
     linear-gradient(
       135deg,
-      #102C27 0%,
-      #174C3C 55%,
-      #285747 100%
+      #080F27 0%,
+      #111E45 55%,
+      #244B91 100%
     );
 
   /* Navigation & Mega Menu */
-  --nav-link-color: #26352F;
-  --nav-link-hover: #174C3C;
-  --mega-sidebar-bg: #DFE9E1;
-  --mega-link-color: #285747;
+  --nav-link-color: #26334D;
+  --nav-link-hover: #244B91;
+  --mega-sidebar-bg: #E4EBF7;
+  --mega-link-color: #244B91;
 
   /* Borders & Dividers */
-  --color-border-light: #E7E9E1;
-  --color-border-card: #DFE5DC;
-  --color-border-dark-card: #D1DDD2;
+  --color-border-light: #E7EBF3;
+  --color-border-card: #E1E7F0;
+  --color-border-dark-card: #CCD7E9;
   --color-border-glass: rgba(255, 255, 255, 0.18);
-  --color-divider-brand: rgba(23, 76, 60, 0.18);
+  --color-divider-brand: rgba(36, 75, 145, 0.18);
   --color-divider-footer: rgba(255, 255, 255, 0.16);
 
   /* Typography Colors */
-  --color-text-primary: #26312D;
-  --color-text-heading: #102C27;
-  --color-text-secondary: #5B655F;
+  --color-text-primary: #293449;
+  --color-text-heading: #080F27;
+  --color-text-secondary: #667085;
   --color-text-inverse: #FFFFFF;
   --color-text-muted-inverse: rgba(255, 255, 255, 0.82);
 
@@ -129,8 +129,8 @@
   /* Shadows */
   --shadow-btn-primary: 10px 6px 0 0 var(--color-primary-shadow);
   --shadow-btn-white: 10px 6px 0 0 #FFFFFF;
-  --shadow-card-subtle: 0 10px 30px rgba(16, 44, 39, 0.08);
-  --shadow-badge-primary: 0 12px 24px rgba(23, 76, 60, 0.18);
+  --shadow-card-subtle: 0 10px 30px rgba(8, 15, 39, 0.08);
+  --shadow-badge-primary: 0 12px 24px rgba(36, 75, 145, 0.18);
 
   /* Motion */
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
