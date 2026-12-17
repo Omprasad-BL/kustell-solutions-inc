@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.kustellsolutionsinc.com//sitemap.xml
+Sitemap: https://www.kustellsolutions.com/sitemap.xml
